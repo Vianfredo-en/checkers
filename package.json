@@ -1,0 +1,12 @@
+{
+  "name": "checkers",
+  "version": "1.0.0",
+  "description": "Two-player browser checkers game with mandatory captures, multi-jumps and kings.",
+  "main": "index.html",
+  "homepage": "https://vianfredo-en.github.io/checkers/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Vianfredo-en/checkers.git"
+  },
+  "license": "MIT"
+}
